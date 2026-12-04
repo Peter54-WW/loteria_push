@@ -106,6 +106,21 @@ Sin conexión con el cantor
 ![](capturas/app_06_error_sin_servidor.png)
 
 
+Evidencia del ciclo TDD
+
+1. Rojo: las pruebas se escriben primero y fallan.
+
+Las pruebas de test/ se escribieron antes que el código. Al correr flutter test con lib/ todavía vacía, nada compila.
+
+![](capturas/error_01_rojo_no_compila.png)
+
+2. Error real atrapado por una prueba.
+
+Las pruebas de la pantalla del juego fallaron: en la ventana de prueba (800 x 600) el botón LOTERÍA y el mensaje del ganador quedaban abajo de la tabla, fuera de la vista, y la prueba no los encontraba. Se corrigió dándole a la prueba una pantalla del tamaño de un teléfono (1080 x 3200).
+
+![](capturas/error_02_pantalla.png)
+
+
 Pruebas de escritorio
 
 Se corrieron en Visual Studio Code con el comando flutter test. Cada captura muestra el archivo de prueba abierto y, en la terminal, el nombre de cada prueba y el resultado. En total son 52 pruebas de la app y todas pasan.
